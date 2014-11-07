@@ -23,6 +23,7 @@ After user agrees to allowing jic to access JIRA in the browser, the JIRA server
 
 # RECOMMENDED SETUP OF JIC
 As of the time of writing this wiki, there is a bug in newer versions of **tlslite** specifically versions >=**0.4.4** which will cause the OAuth dance to fail. Therefore it is recommended to install version **0.4.3** or older for OAuth dance to complete successfully with jic. BUT, if you issue a `pip list` command in your terminal you may see newer version of **tlslite** that is currently used by some other applications you use. So we highly recommend using **virtualenv** specific to jic in which we will install jic's specific dependencies. The easiest way to use **virtualenv** is to install **virtualenvwrapper** to make our lives much easier when we come to use jic or other applications. The recommended optimum method is to have a **virtualenv** for every python application with different requirements in order to avoid polluting your global system python installation. With **virtualenvwrapper**, all you need to do is to issue `workon <env-name>` command to switch to any virtual environment specific to a given application. Once done you can issue deactivate command to get back to your system-wide python environment. To setup jic properly and cleanly, type the following in your command line:
+
 `sudo pip install virtualenv`
 
 `sudo pip install virtualenvwrapper`
@@ -30,7 +31,7 @@ As of the time of writing this wiki, there is a bug in newer versions of **tlsli
 `mkvirtualenv <chosen-jic-env-name>`
 
 That will create and activate a virtual environment exclusive to jic where you can safely install all jic dependencies including the specific version of **tlslite** required for jic to successfully perform OAuth dance.
-Once you are done using jic, you can simply type `deactivate` to go back to our original system python environment. To work on jic again you simply issue `workon <chosen-jic-env-name>` to activate jic's environment.
+Once you are done using jic, you can simply run `deactivate` to go back to our original system python environment. To work on jic again you simply run `workon <chosen-jic-env-name>` to activate jic's environment.
 
 NOTE: It is recommended to create and use virtualenv specific to every python application/tool with multiple dependencies in order to keep your system wide python clean and isolated from specifics of each tool required installations.
 
