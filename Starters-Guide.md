@@ -10,7 +10,7 @@ If you face some issue - please report a bug on [public Linaro bugzilla](https:/
 
 Copy the [initial config file](https://github.com/ototo/jic/blob/master/config) into ~/.jic/ on your machine and edit it making sure that your JIRA server is registered (lines starting with 'o.servers.default' should be updated as a minimum).
 
-If you leave password line commented out, jic will ask for password every time you run it. If you uncomment it and add your password (nor really recommended - storing passwords in plain text is a bad idea) it will not ask it again. What I'd recommend you doing instead is to ask jic to perform an OAuth dance with your JIRA server and get OAuth token/secret pair, which is used as credentials and lets you using jic with no need to enter password. Please see a (TODO: add link) with a description on how to do the OAuth dance.
+If you leave password line commented out, jic will ask for password every time you run it. If you uncomment it and add your password (nor really recommended - storing passwords in plain text is a bad idea) it will not ask it again. What I'd recommend you doing instead is to ask jic to perform an OAuth dance with your JIRA server and get OAuth token/secret pair, which is used as credentials and lets you using jic with no need to enter password. Please see an [OAuth guide](https://github.com/ototo/jic/wiki/Oauth) with a description on how to do the OAuth dance.
 
 If you have a problem performing OAuth dance - please take a look at [this bug report](https://bugs.linaro.org/show_bug.cgi?id=813) (which contains an explanation of the cause and a proposed solution)
 
