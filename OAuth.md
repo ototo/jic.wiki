@@ -24,11 +24,11 @@ After user agrees to allowing jic to access JIRA in the browser, the JIRA server
 # RECOMMENDED SETUP OF JIC
 As of the time of writing this wiki, there is a bug in newer versions of **tlslite** specifically versions >=**0.4.4** which will cause the OAuth dance to fail. Therefore it is recommended to install version **0.4.3** or older for OAuth dance to complete successfully with jic. BUT, if you issue a `pip list` command in your terminal you may see newer version of **tlslite** that is currently used by some other applications you use. So we highly recommend using **virtualenv** specific to jic in which we will install jic's specific dependencies. The easiest way to use **virtualenv** is to install **virtualenvwrapper** to make our lives much easier when we come to use jic or other applications. The recommended optimum method is to have a **virtualenv** for every python application with different requirements in order to avoid polluting your global system python installation. With **virtualenvwrapper**, all you need to do is to issue `workon <env-name>` command to switch to any virtual environment specific to a given application. Once done you can issue deactivate command to get back to your system-wide python environment. To setup jic properly and cleanly, type the following in your command line:
 
-`sudo pip install virtualenv`
-
-`sudo pip install virtualenvwrapper`
-
-`mkvirtualenv <chosen-jic-env-name>`
+```shell
+sudo pip install virtualenv
+sudo pip install virtualenvwrapper
+mkvirtualenv <chosen-jic-env-name>
+```
 
 That will create and activate a virtual environment exclusive to jic where you can safely install all jic dependencies including the specific version of **tlslite** required for jic to successfully perform OAuth dance.
 Once you are done using jic, you can simply run `deactivate` to go back to our original system python environment. To work on jic again you simply run `workon <chosen-jic-env-name>` to activate jic's environment.
@@ -42,4 +42,4 @@ Once you have installed all jic dependencies, and upon first run of the script, 
 3. type `jic servers dance my_staging jic.pem`
 you should see a confirmation dialog in your browser asking you to authenticate jic. After you confirm that, you need to also confirm that for jic by pressing 'y' at the prompt. Now you are done and ready to use jic without credentials being asked from you.
 
-NOTE: the jic.pem is a private key which respective public key was used to register jic on your JIRA server.
+NOTE: **jic.pem** is a file with a private key whose respective public key was used to register jic on your JIRA server.
