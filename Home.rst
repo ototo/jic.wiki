@@ -10,6 +10,6 @@ interpreter being used for implementing end user functions.
 
 In order to ensure that the tool is used from the day one, the initial
 release will contain one major feature - `weekly report`__. Planned
-release date for the initial version is 5 October, 2016.
+release date for the initial version is 30 APril 2017.
 
 __ CommandWeeklyReport
